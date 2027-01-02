@@ -1,20 +1,29 @@
 import { useState } from 'react'
+import {BrowserRouter, Routes, Route } from "react-router-dom"
 import './assets/css/style.css'
 import Header from './components/Header'
-import Main from './components/main'
+import Main from './components/Main'
 import Footer from './components/Footer'
-
-
+import Register from './components/Register'
+import Login from './components/Login'
 
 
 function App() {
   
-
   return (
     <>
+    <BrowserRouter>
     <Header />
-    <Main />
-    <Footer />
+    <Routes>
+      <Route path='/' element={<Main />} />
+      <Route path='/Register' element={<Register />} />
+      <Route path='/Login' element={<Login />} />
+
+    </Routes>
+     <Footer />
+    </BrowserRouter>
+    
+    
        
     </>
   )

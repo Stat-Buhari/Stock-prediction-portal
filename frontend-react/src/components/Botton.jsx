@@ -1,11 +1,11 @@
-
+import { Link } from "react-router-dom"
 
 
 
 const Botton = (props) => {
   return (
     <>
-         <a className={`btn ${props.class}`} href="">{props.text}</a>    
+         <Link className={`btn ${props.class}`} to={props.url}>{props.text}</Link>    
     </>
   )
 }
